@@ -1,0 +1,17 @@
+# Só publicamos a landing page e as imagens que ela usa.
+# Todo o resto (briefings, copys, pesquisas, scripts, drafts) fica local.
+
+*
+!.gitignore
+!pagina-vendas-construcoes-financiadas.html
+!foto1.jpg
+!imagem1.png
+!imagem2.png
+!imagem3.png
+!imagem4.png
+!imagem5.png
+!imagem6.png
+!imagem7.png
+!imagem8.png
+!imagem10.png
+!imagem11.png
